@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divik's Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <h1>Divik's Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#courses"><i class="fas fa-book"></i> Courses</a></li>
+                <li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+                <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="fade-in">
+        <div class="card">
+            <h2>About Me</h2>
+            <p> Hello, I'm Divik, a dedicated and motivated student at Eastern Institute of Technology.  My profound interest regarding the creation, management, and transformation of data into useful data and learning about Linux and learning everything about computers is what drove to pursue this carreer in Information Technology. I now understand how data is stored and managed using databases and structured systems, and I have a strong foundation in data concepts, including data collection, organization, cleaning, analysis, and visualization.  Whether it's through dataset analysis, report creation, or Python development of small data-driven applications, I love working with data to find patterns and insights. Also, now have an understanding of computer systems, such as software and hardware that a computer can have to execute tasks on it.</p>
+        </div>
+    </section>
+
+    <section id="courses" class="slide-in-left">
+        <div class="card">
+            <h2>My Courses</h2>
+            <ul id="course-list">
+                <li>Computer Systems Architecture</li>
+                <li>Data Concepts</li>
+                <li>Programming Fundamentals</li>
+                <li>IT Concepts and Tools</li>
+            </ul>
+            <button id="toggle-courses">Show/Hide Details</button>
+            <div id="course-details" style="display: none;">
+                <h4>Computer Systems Architecture</h4>
+                <p>This course covered computer systems, starting with core concepts like the CPU, memory hierarchies, and digital logic. This foundational knowledge was paired with extensive hands on experience in PC building, where I learned safe hardware handling and how to assemble components into a functional system. On the software side, I gained knowledge of installing and managing multiple operating systems, including Windows, Linux Mint, and the security focused Kali Linux. A key part of the course involved knowledge about the command line, learning to execute commands efficiently in both the Windows and Linux shells. Finally, I explored networking fundamentals, studying protocols like HTTP and TCP, and also using diagnostic tools such as Nmap and Wireshark to analyze network traffic and system interactions.</p>
+                <h4>Data Concepts</h4>
+                <p>Concepts of Data
+                    This course gave learners a solid grasp of data handling and concepts. I gained understanding of how to effectively gather, arrange, and structure data using the right models and formats. I developed skills in ensuring precision and uniformity by organizing and getting ready raw data for analysis. furthermore I learned how to evaluate data, recognize trends and patterns, and make use of tables, charts, and various other visual aids to present information in an understandable manner.
+                    In an effort to better understand how data is transferred, processed, and stored in real-world systems, the course introduced me to fundamental concepts related to databases, data storage, and the client-server relationship. </p>
+                <h4>Programming Fundamentals</h4>
+                <p>This course provided a comprehensive introduction to programming using Python. I learnt aboout the fundamentals, including variables, data types, operators, and control flow structures like loops and conditional statements. The curriculum also covered essential data structures such as lists and dictionaries, defining functions, and handling file input/output. A key focus was on developing strong problem-solving abilities, including algorithmic thinking and debugging. I applied these skills by building several projects: a terminal based ebook reader, and two GUI applications a grading system and a cinema system using Python's Guizero library.</p>
+                <h4>UX/UI Course</h4>
+                <p>The fundamental importance of UX/UI design in contemporary digital products was examined in this course. I developed an understanding of the usability principles, user research methods, and the essential design functions that contribute to successful digital experiences. The impact of good design on user interaction and engagement was also addressed in the curriculum, with particular emphasis on accessibility, participation, and ethical design considerations, including user privacy and permission. I gained knowledge about wireframing, prototyping, visual hierarchy, and design tools when learning the fundamentals of user interface creation. I also learned how to assess user feedback and successfully communicate design insights.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="slide-in-right">
+        <div class="card">
+            <h2>My Projects</h2>
+            <p>Here are some of my projects which inlclude several Python applications.</p>
+                <div class="project-card">
+                    <h3>Ebook Reader</h3>
+                    <p>A terminal based application to read and navigate ebooks.</p>
+                    <p><strong>Tech:</strong> Python</p>
+                </div>
+                <div class="project-card">
+                    <h3>Grading System</h3>
+                    <p>A desktop app to calculate and manage student grades with a simple GUI.</p>
+                    <p><strong>Tech:</strong> Python, Guizero</p>
+                </div>
+                <div class="project-card">
+                    <h3>Cinema App</h3>
+                    <p>A desktop app for browsing movies, showing times, and booking tickets.</p>
+                    <p><strong>Tech:</strong> Python, Guizero</p>
+                </div>
+                <div class="project-card">
+                    <h3>UX/UI Movie App</h3>
+                    <p>A movie app that can be installed on your device for streaming movies and tv shows.</p>
+                    <p><strong>Tech:</strong> Balsamiq</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <div class="card">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item"> Data Analysis</div>
+                <div class="skill-item"> Data Manipulation</div>
+                <div class="skill-item"> Linux</div>
+                <div class="skill-item"> Python</div>
+                <div class="skill-item"> IT Tools</div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="fade-in">
+        <div class="card">
+            <h2>Contact</h2>
+            <p><i class="fas fa-envelope"></i> Email: <a href="divikm24@gmail.com">divikm24@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
